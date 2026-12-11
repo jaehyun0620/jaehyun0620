@@ -57,31 +57,3 @@
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=jaehyun0620&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaehyun0620&layout=compact&theme=tokyonight"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=jaehyun0620&theme=tokyonight&date_format=j%20M%5B%20Y%5D" />
-</div>
-
-<br/>
-
-## Contribution
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/jaehyun0620/jaehyun0620/output/github-contribution-grid-snake.svg" alt="snake contribution graph"/>
-</div>
-
-<br/>
-
-## Dev Quote
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
