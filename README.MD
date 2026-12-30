@@ -1,59 +1,52 @@
-<!-- Typing SVG -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=6C9EF8&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Jaehyun+%F0%9F%91%8B;Intelligent+Systems+%26+IoT;Embedded+%C2%B7+AI+%C2%B7+Frontend" alt="Typing SVG" />
-</div>
+# 金 宰賢（キム・ジェヒョン / KIM JAEHYUN）
 
-<br/>
+バックエンドエンジニアを目指しています。
+漢城大学校 IT融合工学部（知能システム・IoT専攻）を2026年8月に首席・早期卒業しました。
+問題が起きたときは、その場しのぎではなく、原因を理解できるまで向き合うことを大切にしています。
 
-## About Me
+## 主なプロジェクト
 
-- 🎓 Intelligent Systems & IoT
-- 🛠 Embedded · AI · Frontend
-- 🌱 Always learning something new
+### [ベジカリ](https://github.com/yoichi-globalin/Verucari)｜規格外野菜のECサイト（開発中・5名）
 
-<br/>
+`Java 21` `Spring Boot` `Spring Data JPA` `React` `TypeScript`
 
-## Tech Stack
+- ERDをもとにしたエンティティ設計、共通エラー処理などバックエンドの土台づくりを担当
+- メインページAPIを実装。商品ごとの追加クエリ（N+1問題）を避けるため、規格外の理由と画像をまとめて取得
+- 収穫日からの経過日数に応じて割引率と現在価格を計算する処理を実装
 
-**Frontend**
+### [indoor-nav-ai](https://github.com/jaehyun0620/indoor-nav-ai)｜視覚障害者向け室内ナビゲーション（2名）
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white"/>
-</p>
+`Python` `FastAPI` `WebSocket` `YOLOv8` `Gemini API` `Next.js`
 
-**Intelligent Systems & AI**
+- 物体検出の結果をVLMに渡し、AIの誤案内を抑える仕組みを設計
+- 25シナリオの比較実験で、障害物の警告漏れを100%から0%に改善
+- [日本語の詳しい説明](docs/indoor-nav-ai.md)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-</p>
+### [smartfarm_ai](https://github.com/jaehyun0620/smartfarm_ai)｜家庭用IoT植物自動管理システム（3名・チームリーダー）
 
-**IoT & Embedded**
+`Python` `FastAPI` `scikit-learn` `React` `Arduino` `Jetson Nano`
 
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Raspberry Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-</p>
+- センサーの値をもとに、ファンや照明など7つの機器をAIで自動制御
+- モデルの再学習、バージョン管理、ロールバックまでAPIとして実装
+- [日本語の詳しい説明](docs/smartfarm.md)
 
-**Database & Tools**
+### [オグトッパッ](https://github.com/jaehyun0620/Final-05-oguogu)｜地域農産物のECサイト（4名・PL）
 
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-</p>
+`Next.js` `TypeScript` `Zustand` `MongoDB` ／ [デモ](https://final-05-oguogu.vercel.app)
 
-<br/>
+- CRUD機能、状態管理、API連携を担当し、チームのコードレビューを実施
+- APIへの過剰なリクエストを、呼び出しの流れを整理して解決
 
+## スキル
+
+| 分野 | 技術 |
+|---|---|
+| バックエンド | Java, Spring Boot, Spring Data JPA（学習・開発中）, Python, FastAPI |
+| フロントエンド | TypeScript, JavaScript, React, Next.js, Zustand, Tailwind CSS |
+| AI・IoT | YOLOv8, scikit-learn, Arduino, Jetson Nano, C |
+| ツール | Git / GitHub, Figma, Notion |
+
+## 語学
+
+- 韓国語：母語
+- 日本語：JLPT N2 受験済み（2026年12月・結果待ち）、BJT 386点
